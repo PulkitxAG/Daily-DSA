@@ -5,12 +5,9 @@ class Solution:
         mini = float('inf')
         ans = 0
         n = len(nums)
-
         for i in range(n):
             prefix += nums[i]
-
             left_avg = prefix // (i + 1)
-
             if i == n - 1:
                 right_avg = 0
             else:
